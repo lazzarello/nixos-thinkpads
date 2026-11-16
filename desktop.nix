@@ -245,6 +245,7 @@ in
     # input is the only way it moves.
     pkgs-unstable.claude-code
     pkgs-unstable.tuple
+    pkgs-unstable.zoom-us
 
     # Pi Coding Agent
     # Installed from `nix profile add github:NixOS/nixpkgs/nixos-unstable#pi-coding-agent`
