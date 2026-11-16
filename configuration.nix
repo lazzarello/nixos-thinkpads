@@ -104,6 +104,7 @@
     pciutils
     pcsc-tools
     libnotify
+    just
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
