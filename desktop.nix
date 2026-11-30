@@ -208,7 +208,7 @@ in
     screenrec # the toggle wrapper defined above, bound to Mod+Print
     vlc
     audacity
-    signal-desktop
+    pkgs-unstable.signal-desktop
 
     # Lightweight file manager with UDisks2/GVfs removable and network media support.
     thunar
